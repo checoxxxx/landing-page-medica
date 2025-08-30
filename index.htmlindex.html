@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MediCare Solutions by AiZentek - Atención Médica Especializada</title>
+    <meta name="description" content="Servicios médicos especializados para clínicas dentales, de belleza, fisioterapia y atención médica general. Reserva tu cita en línea." />
+    
+    <!-- Fuentes y estilos -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="/static/style.css" rel="stylesheet" />
+    
+    <!-- Meta tags para SEO médico -->
+    <meta name="keywords" content="clínica dental, clínica de belleza, fisioterapia, atención médica, citas médicas online" />
+    <meta name="author" content="MediCare Solutions by AiZentek" />
+    
+    <!-- Configuración de Tailwind personalizada -->
+    <script>
+        tailwind.config = {
+          theme: {
+            extend: {
+              colors: {
+                'medical-blue': '#1E88E5',
+                'medical-blue-dark': '#1565C0',
+                'medical-green': '#2BB673',
+                'medical-green-dark': '#009688',
+                'medical-gray': '#333333',
+                'medical-gray-light': '#F5F7FA',
+                'medical-orange': '#FFB74D'
+              },
+              fontFamily: {
+                'inter': ['Inter', 'sans-serif']
+              }
+            }
+          }
+        }
+    </script>
+</head>
+<body class="font-inter bg-white text-medical-gray">
+    <div>
+        <!-- Header / Navegación -->
+        <header class="bg-white shadow-lg fixed w-full top-0 z-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex justify-between items-center h-16">
+                    <div class="flex items-center">
+                        <i class="fas fa-heartbeat text-2xl text-medical-blue mr-2"></i>
+                        <span class="text-xl font-bold text-medical-gray">MediCare Solutions by AiZentek</span>
+                    </div>
+                    <nav class="hidden md:flex space-x-8">
+                        <a href="#servicios" class="text-medical-gray hover:text-medical-blue transition-colors">Servicios</a>
+                        <a href="#como-funciona" class="text-medical-gray hover:text-medical-blue transition-colors">Cómo funciona</a>
+                        <a href="#testimonios" class="text-medical-gray hover:text-medical-blue transition-colors">Testimonios</a>
+                        <a href="#reservar" class="text-medical-gray hover:text-medical-blue transition-colors">Reservar</a>
+                        <a href="#contacto" class="text-medical-gray hover:text-medical-blue transition-colors">Contacto</a>
+                    </nav>
+                    <a href="#reservar" class="bg-medical-blue text-white px-6 py-2 rounded-lg hover:bg-medical-blue-dark transition-colors font-medium inline-block">
+                        <i class="fas fa-calendar-plus mr-2"></i>Reservar Cita
+                    </a>
+                </div>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="pt-20 bg-gradient-to-b from-medical-gray-light to-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <h1 class="text-4xl md:text-5xl font-bold text-medical-gray leading-tight mb-6">
+                            Atención médica especializada 
+                            <span class="text-medical-blue"> cuando la necesitas</span>
+                        </h1>
+                        <p class="text-xl text-gray-600 mb-8 leading-relaxed">
+                            Reserva citas en línea en menos de 24 horas. Consultas presenciales y telemedicina con los mejores especialistas médicos.
+                        </p>
+                        <div class="flex flex-col sm:flex-row gap-4">
+                            <a href="#reservar" class="bg-medical-blue text-white px-8 py-4 rounded-lg hover:bg-medical-blue-dark transition-colors font-medium text-lg inline-block">
+                                <i class="fas fa-calendar-check mr-2"></i>Reservar Cita Ahora
+                            </a>
+                            <a href="#servicios" class="border-2 border-medical-green text-medical-green px-8 py-4 rounded-lg hover:bg-medical-green hover:text-white transition-colors font-medium text-lg inline-block">
+                                <i class="fas fa-heart mr-2"></i>Ver Servicios
+                            </a>
+                        </div>
+                    </div>
+                    <div class="relative">
+                        <div class="bg-medical-blue rounded-2xl p-8 shadow-xl">
+                            <div class="text-white text-center">
+                                <i class="fas fa-user-md text-6xl mb-4"></i>
+                                <h3 class="text-2xl font-bold mb-2">Médicos Certificados</h3>
+                                <p class="text-blue-100">Profesionales con más de 10 años de experiencia</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Credenciales y confianza -->
+        <section class="py-12 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                    <div class="flex flex-col items-center">
+                        <div class="bg-medical-green text-white rounded-full w-16 h-16 flex items-center justify-center text-2xl mb-2">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="text-2xl font-bold text-medical-gray">+50,000</div>
+                        <div class="text-gray-600">Pacientes atendidos</div>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <div class="bg-medical-blue text-white rounded-full w-16 h-16 flex items-center justify-center text-2xl mb-2">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <div class="text-2xl font-bold text-medical-gray">15+</div>
+                        <div class="text-gray-600">Años de experiencia</div>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <div class="bg-medical-orange text-white rounded-full w-16 h-16 flex items-center justify-center text-2xl mb-2">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="text-2xl font-bold text-medical-gray">4.9/5</div>
+                        <div class="text-gray-600">Calificación promedio</div>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <div class="bg-medical-green-dark text-white rounded-full w-16 h-16 flex items-center justify-center text-2xl mb-2">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="text-2xl font-bold text-medical-gray">24h</div>
+                        <div class="text-gray-600">Respuesta máxima</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Servicios Especializados -->
+        <section id="servicios" class="py-20 bg-medical-gray-light">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold text-medical-gray mb-4">
+                        Nuestros Servicios Especializados
+                    </h2>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                        Ofrecemos atención médica integral con especialistas certificados en diversas áreas de la salud
+                    </p>
+                </div>
+                
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Clínicas Dentales -->
+                    <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow p-8 text-center">
+                        <div class="bg-medical-blue text-white rounded-full w-20 h-20 flex items-center justify-center text-3xl mx-auto mb-6">
+                            <i class="fas fa-tooth"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-medical-gray mb-4">Clínicas Dentales</h3>
+                        <ul class="text-gray-600 space-y-2 mb-6 text-left">
+                            <li><i class="fas fa-check text-medical-green mr-2"></i>Odontología general</li>
+                            <li><i class="fas fa-check text-medical-green mr-2"></i>Ortodoncia</li>
+                            <li><i class="fas fa-check text-medical-green mr-2"></i>Implantes dentales</li>
+                            <li><i class="fas fa-check text-medical-green mr-2"></i>Blanqueamiento dental</li>
+                            <li><i class="fas fa-check text-medical-green mr-2"></i>Endodoncia</li>
+                        </ul>
+                        <a href="#reservar" class="block w-full bg-medical-blue text-white py-3 rounded-lg hover:bg-medical-blue-dark transition-colors font-medium text-center">
+                            Agendar Consulta Dental
+                        </a>
+                    </div>
+
+                    <!-- Clínicas de Belleza -->
+                    <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow p-8 text-center">
+                        <div class="bg-medical-orange text-white rounded-full w-20 h-20 flex items-center justify-center text-3xl mx-auto mb-6">
+                            <i class="fas fa-spa"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-medical-gray mb-4">Clínicas de Belleza</h3>
+                        <ul class="text-gray-600 space-y-2 mb-6 text-left">
+                            <li><i class="fas fa-check text-medical-green mr-2"></i>Tratamientos faciales</li>
+                            <li><i class="fas fa-check text-medical-green mr-2"></i>Botox y rellenos</li>
+                            <li><i class="fas fa-check text-medical-green mr-2"></i>Láser depilatorio</li>
+                            <li><i class="fas fa-check text-medical-green mr-2"></i>Rejuvenecimiento</li>
+                            <li><i class="fas fa-check text-medical-green mr-2"></i>Medicina estética</li>
+                        </ul>
+                        <a href="#reservar" class="block w-full bg-medical-orange text-white py-3 rounded-lg hover:opacity-90 transition-opacity font-medium text-center">
+                            Consulta de Belleza
+                        </a>
+                    </div>
+
+                    <!-- Fisioterapia -->
+                    <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow p-8 text-center">
+                        <div class="bg-medical-green text-white rounded-full w-20 h-20 flex items-center justify-center text-3xl mx-auto mb-6">
+                            <i class="fas fa-dumbbell"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-medical-gray mb-4">Fisioterapia</h3>
+                        <ul class="text-gray-600 space-y-2 mb-6 text-left">
+                            <li><i class="fas fa-check text-medical-green mr-2"></i>Rehabilitación</li>
+                            <li><i class="fas fa-check text-medical-green mr-2"></i>Terapia deportiva</li>
+                            <li><i class="fas fa-check text-medical-green mr-2"></i>Dolor de espalda</li>
+                            <li><i class="fas fa-check text-medical-green mr-2"></i>Lesiones musculares</li>
+                            <li><i class="fas fa-check text-medical-green mr-2"></i>Terapia manual</li>
+                        </ul>
+                        <a href="#reservar" class="block w-full bg-medical-green text-white py-3 rounded-lg hover:bg-medical-green-dark transition-colors font-medium text-center">
+                            Sesión de Fisioterapia
+                        </a>
+                    </div>
+
+                    <!-- Medicina General -->
+                    <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow p-8 text-center">
+                        <div class="bg-medical-green-dark text-white rounded-full w-20 h-20 flex items-center justify-center text-3xl mx-auto mb-6">
+                            <i class="fas fa-stethoscope"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-medical-gray mb-4">Medicina General</h3>
+                        <ul class="text-gray-600 space-y-2 mb-6 text-left">
+                            <li><i class="fas fa-check text-medical-green mr-2"></i>Consultas generales</li>
+                            <li><i class="fas fa-check text-medical-green mr-2"></i>Chequeos preventivos</li>
+                            <li><i class="fas fa-check text-medical-green mr-2"></i>Telemedicina</li>
+                            <li><i class="fas fa-check text-medical-green mr-2"></i>Medicina familiar</li>
+                            <li><i class="fas fa-check text-medical-green mr-2"></i>Seguimiento médico</li>
+                        </ul>
+                        <a href="#reservar" class="block w-full bg-medical-green-dark text-white py-3 rounded-lg hover:opacity-90 transition-opacity font-medium text-center">
+                            Consulta Médica
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cómo funciona -->
+        <section id="como-funciona" class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold text-medical-gray mb-4">
+                        Cómo funciona nuestro sistema
+                    </h2>
+                    <p class="text-xl text-gray-600">
+                        Proceso simple y rápido para acceder a atención médica de calidad
+                    </p>
+                </div>
+                
+                <div class="grid md:grid-cols-3 gap-12">
+                    <div class="text-center">
+                        <div class="bg-medical-blue text-white rounded-full w-16 h-16 flex items-center justify-center text-2xl font-bold mx-auto mb-6">
+                            1
+                        </div>
+                        <h3 class="text-xl font-bold text-medical-gray mb-4">
+                            <i class="fas fa-calendar-plus mr-2 text-medical-blue"></i>
+                            Reserva tu cita
+                        </h3>
+                        <p class="text-gray-600 leading-relaxed">
+                            Selecciona el tipo de consulta, fecha y horario disponible. Sistema de reservas 24/7 con confirmación inmediata.
+                        </p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="bg-medical-green text-white rounded-full w-16 h-16 flex items-center justify-center text-2xl font-bold mx-auto mb-6">
+                            2
+                        </div>
+                        <h3 class="text-xl font-bold text-medical-gray mb-4">
+                            <i class="fas fa-user-md mr-2 text-medical-green"></i>
+                            Consulta con especialista
+                        </h3>
+                        <p class="text-gray-600 leading-relaxed">
+                            Recibe atención personalizada de nuestros médicos certificados, ya sea presencial o por telemedicina.
+                        </p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="bg-medical-orange text-white rounded-full w-16 h-16 flex items-center justify-center text-2xl font-bold mx-auto mb-6">
+                            3
+                        </div>
+                        <h3 class="text-xl font-bold text-medical-gray mb-4">
+                            <i class="fas fa-clipboard-check mr-2 text-medical-orange"></i>
+                            Seguimiento personalizado
+                        </h3>
+                        <p class="text-gray-600 leading-relaxed">
+                            Recibe tu diagnóstico, tratamiento y plan de seguimiento. Acceso a tu historial médico las 24 horas.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonios -->
+        <section id="testimonios" class="py-20 bg-medical-gray-light">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold text-medical-gray mb-4">
+                        Lo que dicen nuestros pacientes
+                    </h2>
+                    <p class="text-xl text-gray-600">
+                        Testimonios reales de personas que han confiado en nosotros
+                    </p>
+                </div>
+                
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-white rounded-xl shadow-lg p-8">
+                        <div class="flex items-center mb-6">
+                            <div class="bg-medical-blue text-white rounded-full w-12 h-12 flex items-center justify-center font-bold text-lg mr-4">
+                                M
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-medical-gray">María González</h4>
+                                <p class="text-gray-600">Tratamiento dental</p>
+                            </div>
+                        </div>
+                        <div class="flex text-medical-orange mb-4">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="text-gray-600 leading-relaxed">
+                            "Excelente atención. El Dr. López me ayudó con mi problema dental de manera muy profesional. El proceso de reserva fue muy fácil."
+                        </p>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl shadow-lg p-8">
+                        <div class="flex items-center mb-6">
+                            <div class="bg-medical-green text-white rounded-full w-12 h-12 flex items-center justify-center font-bold text-lg mr-4">
+                                C
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-medical-gray">Carlos Martínez</h4>
+                                <p class="text-gray-600">Fisioterapia</p>
+                            </div>
+                        </div>
+                        <div class="flex text-medical-orange mb-4">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="text-gray-600 leading-relaxed">
+                            "Después de mi lesión deportiva, el equipo de fisioterapia me ayudó a recuperarme completamente. Muy recomendado."
+                        </p>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl shadow-lg p-8">
+                        <div class="flex items-center mb-6">
+                            <div class="bg-medical-orange text-white rounded-full w-12 h-12 flex items-center justify-center font-bold text-lg mr-4">
+                                A
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-medical-gray">Ana Silva</h4>
+                                <p class="text-gray-600">Medicina estética</p>
+                            </div>
+                        </div>
+                        <div class="flex text-medical-orange mb-4">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="text-gray-600 leading-relaxed">
+                            "Los tratamientos de belleza superaron mis expectativas. Personal muy profesional y resultados increíbles."
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="py-20 bg-white">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold text-medical-gray mb-4">
+                        Preguntas Frecuentes
+                    </h2>
+                    <p class="text-xl text-gray-600">
+                        Respuestas a las dudas más comunes sobre nuestros servicios
+                    </p>
+                </div>
+                
+                <div class="space-y-6">
+                    <div class="bg-medical-gray-light rounded-xl p-6">
+                        <h3 class="text-xl font-bold text-medical-gray mb-3">
+                            <i class="fas fa-question-circle text-medical-blue mr-2"></i>
+                            ¿Cómo puedo reservar una cita?
+                        </h3>
+                        <p class="text-gray-600 leading-relaxed">
+                            Puedes reservar tu cita de forma online las 24 horas del día a través de nuestro sistema de reservas. Simplemente selecciona el tipo de consulta, fecha y horario disponible. Recibirás una confirmación inmediata por email y WhatsApp.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-medical-gray-light rounded-xl p-6">
+                        <h3 class="text-xl font-bold text-medical-gray mb-3">
+                            <i class="fas fa-shield-alt text-medical-green mr-2"></i>
+                            ¿Cómo protegen mis datos médicos?
+                        </h3>
+                        <p class="text-gray-600 leading-relaxed">
+                            Cumplimos estrictamente con la normativa de protección de datos médicos. Toda tu información se almacena de forma segura y encriptada. Solo el personal médico autorizado tiene acceso a tu historial clínico.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-medical-gray-light rounded-xl p-6">
+                        <h3 class="text-xl font-bold text-medical-gray mb-3">
+                            <i class="fas fa-credit-card text-medical-orange mr-2"></i>
+                            ¿Qué seguros médicos aceptan?
+                        </h3>
+                        <p class="text-gray-600 leading-relaxed">
+                            Trabajamos con los principales seguros médicos del país. También ofrecemos planes de pago flexibles y consultas particulares. Consulta con nuestro equipo para verificar la cobertura de tu seguro.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-medical-gray-light rounded-xl p-6">
+                        <h3 class="text-xl font-bold text-medical-gray mb-3">
+                            <i class="fas fa-video text-medical-blue mr-2"></i>
+                            ¿Ofrecen consultas por telemedicina?
+                        </h3>
+                        <p class="text-gray-600 leading-relaxed">
+                            Sí, ofrecemos consultas por telemedicina para casos que no requieren examen físico. Estas consultas tienen la misma calidad que las presenciales y puedes acceder desde cualquier lugar con conexión a internet.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sistema de Reservas Aizentek -->
+        <section id="reservar" class="py-20 bg-white">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <h2 class="text-4xl md:text-5xl font-bold text-medical-gray mb-6">
+                        Reserva tu Cita Médica
+                    </h2>
+                    <p class="text-xl text-gray-600 mb-4">
+                        Selecciona el servicio, fecha y horario que prefieras
+                    </p>
+                    <div class="flex items-center justify-center space-x-6 text-sm text-gray-500">
+                        <span class="flex items-center">
+                            <i class="fas fa-clock text-medical-blue mr-2"></i>
+                            Disponible 24/7
+                        </span>
+                        <span class="flex items-center">
+                            <i class="fas fa-shield-alt text-medical-green mr-2"></i>
+                            Datos seguros
+                        </span>
+                        <span class="flex items-center">
+                            <i class="fas fa-check text-medical-orange mr-2"></i>
+                            Confirmación inmediata
+                        </span>
+                    </div>
+                </div>
+                
+                <!-- Calendario Aizentek Embebido -->
+                <div class="bg-white rounded-2xl shadow-xl border border-gray-100 overflow-hidden">
+                    <iframe 
+                        src="https://launchpad.aizentek.com/widget/bookings/aizentek"
+                        width="100%"
+                        height="800"
+                        frameborder="0"
+                        title="Calendario de Reservas Médicas Aizentek"
+                        class="w-full h-full min-h-[600px]"
+                        allowfullscreen="true">
+                    </iframe>
+                </div>
+                
+                <!-- Información adicional -->
+                <div class="mt-8 text-center">
+                    <p class="text-gray-600 mb-4">
+                        Sistema de reservas médicas powered by Aizentek
+                    </p>
+                    <div class="flex justify-center space-x-8 text-sm">
+                        <div class="flex items-center text-medical-blue">
+                            <i class="fas fa-user-md mr-2"></i>
+                            <span>Especialistas certificados</span>
+                        </div>
+                        <div class="flex items-center text-medical-green">
+                            <i class="fas fa-calendar-check mr-2"></i>
+                            <span>Reserva en tiempo real</span>
+                        </div>
+                        <div class="flex items-center text-medical-orange">
+                            <i class="fas fa-bell mr-2"></i>
+                            <span>Recordatorios automáticos</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer id="contacto" class="bg-medical-gray text-white py-16">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid md:grid-cols-4 gap-8">
+                    <div>
+                        <div class="flex items-center mb-6">
+                            <i class="fas fa-heartbeat text-2xl text-medical-blue mr-2"></i>
+                            <span class="text-xl font-bold">MediCare Solutions by AiZentek</span>
+                        </div>
+                        <p class="text-gray-300 leading-relaxed mb-4">
+                            Atención médica especializada con más de 15 años de experiencia. Sistema de reservas powered by AiZentek. Tu salud es nuestra prioridad.
+                        </p>
+                        <div class="flex space-x-4">
+                            <a href="#" class="bg-medical-blue hover:bg-medical-blue-dark p-3 rounded-full transition-colors">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="bg-medical-blue hover:bg-medical-blue-dark p-3 rounded-full transition-colors">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="bg-medical-blue hover:bg-medical-blue-dark p-3 rounded-full transition-colors">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-lg font-bold mb-6">Servicios</h3>
+                        <ul class="space-y-3 text-gray-300">
+                            <li><a href="#" class="hover:text-medical-blue transition-colors">Clínicas Dentales</a></li>
+                            <li><a href="#" class="hover:text-medical-blue transition-colors">Clínicas de Belleza</a></li>
+                            <li><a href="#" class="hover:text-medical-blue transition-colors">Fisioterapia</a></li>
+                            <li><a href="#" class="hover:text-medical-blue transition-colors">Medicina General</a></li>
+                            <li><a href="#" class="hover:text-medical-blue transition-colors">Telemedicina</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-lg font-bold mb-6">Contacto</h3>
+                        <ul class="space-y-3 text-gray-300">
+                            <li class="flex items-center">
+                                <i class="fas fa-envelope text-medical-green mr-3"></i>
+                                <a href="mailto:info@medicare.com" class="hover:text-medical-blue transition-colors">info@medicare.com</a>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-map-marker-alt text-medical-green mr-3"></i>
+                                <span>Calle Salud 123, Madrid</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-clock text-medical-green mr-3"></i>
+                                <span>Lun - Vie: 8:00 - 20:00</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-calendar-alt text-medical-green mr-3"></i>
+                                <a href="#reservar" class="hover:text-medical-blue transition-colors">Reservar online</a>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-lg font-bold mb-6">Información Legal</h3>
+                        <ul class="space-y-3 text-gray-300">
+                            <li><a href="#" class="hover:text-medical-blue transition-colors">Política de Privacidad</a></li>
+                            <li><a href="#" class="hover:text-medical-blue transition-colors">Términos y Condiciones</a></li>
+                            <li><a href="#" class="hover:text-medical-blue transition-colors">Aviso Legal</a></li>
+                            <li><a href="#" class="hover:text-medical-blue transition-colors">Protección de Datos</a></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="border-t border-gray-600 mt-12 pt-8 text-center text-gray-300">
+                    <p>&copy; 2024 MediCare Solutions by AiZentek. Todos los derechos reservados.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+    
+    <!-- Scripts de interactividad -->
+    <script src="/static/app.js"></script>
+</body>
+</html>
